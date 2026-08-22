@@ -1,0 +1,23 @@
+[
+    { "kanji": "氷", "hiragana": "こおり", "romaji": "kōri", "definition": "ice", "example": "氷が冷たい" },
+    { "kanji": "水", "hiragana": "みず", "romaji": "mizu", "definition": "water", "example": "" },
+    { "kanji": "牛乳", "hiragana": "ぎゅうにゅう", "romaji": "Gyūnyū", "definition": "milk", "example": "" },
+    { "kanji": "餃子", "hiragana": "ぎょうざ", "romaji": "gyōza", "definition": "gyoza", "example": "餃子はいくらですか" },
+    { "kanji": "生", "hiragana": "なま", "romaji": "nama", "definition": "raw (raw food)", "example": "" },
+    { "kanji": "お茶", "hiragana": "おちゃ", "romaji": "ocha", "definition": "tea", "example": "" },
+    { "kanji": "安い", "hiragana": "やすい", "romaji": "yasui", "definition": "cheap", "example": "" },
+    { "kanji": "人気", "hiragana": "にんき", "romaji": "ninki", "definition": "popular<br>", "example": "人気の猫カフェ" },
+    { "kanji": "甘い", "hiragana": "あまい", "romaji": "amai", "definition": "sweet", "example": "女子に甘い" },
+    { "kanji": "ちょっと", "hiragana": "ちょっと", "romaji": "chotto", "definition": "a little", "example": "ちょっと難しいです" },
+    { "kanji": "ゴミ箱", "hiragana": "ゴミばこ", "romaji": "gomibako", "definition": "trash can", "example": "ゴミ箱はありますか" },
+    { "kanji": "胡椒い", "hiragana": "こしょう", "romaji": "koshō", "definition": "pepper", "example": "" },
+    { "kanji": "飲み物", "hiragana": "のみもの", "romaji": "nomimono", "definition": "drink", "example": "" },
+    { "kanji": "定食", "hiragana": "ていしょく", "romaji": "teishoku", "definition": "meal set", "example": "唐揚げ定食お願いします" },
+    { "kanji": "無料", "hiragana": "むりょう", "romaji": "muryō", "definition": "no charge, free", "example": "お茶も無料です" },
+    { "kanji": "人つ", "hiragana": "ひとつ", "romaji": "hitotsu", "definition": "1 item", "example": "" },
+    { "kanji": "二つ", "hiragana": "ふたつ", "romaji": "futatsu", "definition": "2 items", "example": "" },
+    { "kanji": "六つ", "hiragana": "むっつ", "romaji": "muttsu", "definition": "6 items", "example": "" },
+    { "kanji": "唐揚げ", "hiragana": "からあげ", "romaji": "karaage", "definition": "fried-chicken", "example": "唐揚げ定食お願いします" },
+    { "kanji": "お願いします", "hiragana": "おねがいします", "romaji": "onegaishimasu", "definition": "please", "example": "唐揚げ定食お願いします" },
+    { "kanji": "寿司屋", "hiragana": "すしや", "romaji": "sushi-ya", "definition": "Sushi shop", "example": "金曜日に寿司屋に行きます" }
+]
