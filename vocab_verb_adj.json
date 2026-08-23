@@ -1,0 +1,23 @@
+[
+    { "kanji": "予約", "hiragana": "よやく", "romaji": "yokaku", "definition": "reservation/booking", "example": "今 チケットを予約します" },
+    { "kanji": "探し", "hiragana": "さがし", "romaji": "sagashi", "definition": "look for", "example": "いいホテルを探しましょう" },
+    { "kanji": "見つけ", "hiragana": "みつけ", "romaji": "mitsuke", "definition": "find", "example": "もっと大きい水族館を見つけましょう" },
+    { "kanji": "前", "hiragana": "まえ", "romaji": "mae", "definition": "in front, before", "example": "ATM はジムの前です" },
+    { "kanji": "隣", "hiragana": "となり", "romaji": "tonari", "definition": "next to", "example": "ATM の隣で会いましょう" },
+    { "kanji": "後ろ", "hiragana": "うしろ", "romaji": "ushiro", "definition": "behind", "example": "エレベーターはロビーの後ろです" },
+    { "kanji": "無料", "hiragana": "むりょう", "romaji": "muryō", "definition": "no charge, free", "example": "お茶も無料です" },
+    { "kanji": "安い", "hiragana": "やすい", "romaji": "yasui", "definition": "cheap", "example": "" },
+    { "kanji": "静か", "hiragana": "しずか", "romaji": "shizuka", "definition": "quiet", "example": "静かにしてください" },
+    { "kanji": "遠い", "hiragana": "とおい", "romaji": "tōi", "definition": "far", "example": "ホテルは遠いですか" },
+    { "kanji": "人気", "hiragana": "にんき", "romaji": "ninki", "definition": "popular<br>", "example": "人気の猫カフェ" },
+    { "kanji": "ちょっと", "hiragana": "ちょっと", "romaji": "chotto", "definition": "a little", "example": "ちょっと難しいです" },
+    { "kanji": "ゆっくり", "hiragana": "ゆっくり", "romaji": "yukkuri", "definition": "slow, relax", "example": "そこで ゆっくりしますか" },
+    { "kanji": "暗い", "hiragana": "くらい", "romaji": "kurai", "definition": "dark", "example": "今はもう暗い" },
+    { "kanji": "今", "hiragana": "いま", "romaji": "ima", "definition": "now", "example": "今はもう暗い" },
+    { "kanji": "弾き", "hiragana": "ひき", "romaji": "hiki", "definition": "to play (instrument)", "example": "" },
+    { "kanji": "踊り", "hiragana": "おどり", "romaji": "odori", "definition": "to dance", "example": "" },
+    { "kanji": "お願いします", "hiragana": "おねがいします", "romaji": "onegaishimasu", "definition": "please (polite)", "example": "胡椒お願いします" },
+    { "kanji": "来ます", "hiragana": "きます", "romaji": "kimasu", "definition": "Comming, arive", "example": "何時に来ますか" },
+    { "kanji": "行きます", "hiragana": "いきます", "romaji": "ikimasu", "definition": "Going", "example": "母は月曜日に空港に行きます" },
+    { "kanji": "難しい", "hiragana": "むずかしい", "romaji": "muzukashī", "definition": "difficult", "example": "この漢字は難しいですね" }
+]

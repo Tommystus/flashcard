@@ -1,0 +1,10 @@
+[
+    { "kanji": "学校", "hiragana": "がっこう", "romaji": "gakko~", "definition": "school", "example": "" },
+    { "kanji": "遠い", "hiragana": "とおい", "romaji": "tōi", "definition": "far", "example": "ホテルは遠いですか" },
+    { "kanji": "甘い", "hiragana": "あまい", "romaji": "amai", "definition": "sweet", "example": "女子に甘い" },
+    { "kanji": "ちょっと", "hiragana": "ちょっと", "romaji": "chotto", "definition": "a little", "example": "ちょっと難しいです" },
+    { "kanji": "家族", "hiragana": "かぞく", "romaji": "kazoku", "definition": "family", "example": "" },
+    { "kanji": "来ます", "hiragana": "きます", "romaji": "kimasu", "definition": "Comming, arive", "example": "何時に来ますか" },
+    { "kanji": "行きます", "hiragana": "いきます", "romaji": "ikimasu", "definition": "Going", "example": "母は月曜日に空港に行きます" },
+    { "kanji": "難しい", "hiragana": "むずかしい", "romaji": "muzukashī", "definition": "difficult", "example": "この漢字は難しいですね" }
+]

@@ -1,0 +1,15 @@
+[
+    { "kanji": "探し", "hiragana": "さがし", "romaji": "sagashi", "definition": "look for", "example": "いいホテルを探しましょう" },
+    { "kanji": "見つけ", "hiragana": "みつけ", "romaji": "mitsuke", "definition": "find", "example": "もっと大きい水族館を見つけましょう" },
+    { "kanji": "番号", "hiragana": "ばんごう", "romaji": "bango~", "definition": "number", "example": "" },
+    { "kanji": "前", "hiragana": "まえ", "romaji": "mae", "definition": "in front, before", "example": "ATM はジムの前です" },
+    { "kanji": "隣", "hiragana": "となり", "romaji": "tonari", "definition": "next to", "example": "ATM の隣で会いましょう" },
+    { "kanji": "後ろ", "hiragana": "うしろ", "romaji": "ushiro", "definition": "behind", "example": "エレベーターはロビーの後ろです" },
+    { "kanji": "安い", "hiragana": "やすい", "romaji": "yasui", "definition": "cheap", "example": "" },
+    { "kanji": "人気", "hiragana": "にんき", "romaji": "ninki", "definition": "popular<br>", "example": "人気の猫カフェ" },
+    { "kanji": "ちょっと", "hiragana": "ちょっと", "romaji": "chotto", "definition": "a little", "example": "ちょっと難しいです" },
+    { "kanji": "タオル", "hiragana": "タオル", "romaji": "taoru", "definition": "towel", "example": "" },
+    { "kanji": "腕時計", "hiragana": "うでどけい", "romaji": "udedokei", "definition": "wrist watch", "example": "" },
+    { "kanji": "店", "hiragana": "みせ", "romaji": "mise", "definition": "store", "example": "素敵な店を見つけました" },
+    { "kanji": "難しい", "hiragana": "むずかしい", "romaji": "muzukashī", "definition": "difficult", "example": "この漢字は難しいですね" }
+]

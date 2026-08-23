@@ -1,0 +1,17 @@
+[
+    { "kanji": "番号", "hiragana": "ばんごう", "romaji": "bango~", "definition": "number", "example": "" },
+    { "kanji": "晴れ", "hiragana": "はれ", "romaji": "hare", "definition": "sunny", "example": "晴れの日は" },
+    { "kanji": "後ろ", "hiragana": "うしろ", "romaji": "ushiro", "definition": "behind", "example": "エレベーターはロビーの後ろです" },
+    { "kanji": "暗い", "hiragana": "くらい", "romaji": "kurai", "definition": "dark", "example": "今はもう暗い" },
+    { "kanji": "今", "hiragana": "いま", "romaji": "ima", "definition": "now", "example": "今はもう暗い" },
+    { "kanji": "一日", "hiragana": "ついたち", "romaji": "tsuitachi", "definition": "1st day", "example": "" },
+    { "kanji": "二日", "hiragana": "ふつか", "romaji": "futsuka", "definition": "2nd day", "example": "毎月二日はセールの日です" },
+    { "kanji": "三日", "hiragana": "みっか", "romaji": "mikka", "definition": "3th day", "example": "" },
+    { "kanji": "土曜日", "hiragana": "どようび", "romaji": "Doyōbi", "definition": "Saturday", "example": "" },
+    { "kanji": "日曜日", "hiragana": "にちようび", "romaji": "Nichiyōbi", "definition": "Sunday", "example": "" },
+    { "kanji": "先週", "hiragana": "せんしゅう", "romaji": "senshū", "definition": "last week", "example": "先週 綺麗なテレビを見つけました" },
+    { "kanji": "来週", "hiragana": "らいしゅう", "romaji": "raishū", "definition": "next week", "example": "来週も行きましょうか" },
+    { "kanji": "来ます", "hiragana": "きます", "romaji": "kimasu", "definition": "Comming, arive", "example": "何時に来ますか" },
+    { "kanji": "行きます", "hiragana": "いきます", "romaji": "ikimasu", "definition": "Going", "example": "母は月曜日に空港に行きます" },
+    { "kanji": "難しい", "hiragana": "むずかしい", "romaji": "muzukashī", "definition": "difficult", "example": "この漢字は難しいですね" }
+]
